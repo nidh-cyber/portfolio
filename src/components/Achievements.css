@@ -1,0 +1,146 @@
+.achievements-section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.achievement-card {
+  background: rgba(30, 41, 59, 0.5);
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  transition: all 0.3s ease;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.achievement-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gradient-1);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.achievement-card.gradient-1::before {
+  background: var(--gradient-1);
+}
+
+.achievement-card.gradient-2::before {
+  background: var(--gradient-2);
+}
+
+.achievement-card.gradient-3::before {
+  background: var(--gradient-3);
+}
+
+.achievement-card:hover {
+  border-color: rgba(99, 102, 241, 0.5);
+  box-shadow: 0 20px 40px rgba(99, 102, 241, 0.3);
+}
+
+.achievement-card:hover::before {
+  opacity: 1;
+}
+
+.achievement-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.5rem;
+  background: var(--gradient-1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+}
+
+.achievement-card.gradient-1 .achievement-icon {
+  background: var(--gradient-1);
+}
+
+.achievement-card.gradient-2 .achievement-icon {
+  background: var(--gradient-2);
+}
+
+.achievement-card.gradient-3 .achievement-icon {
+  background: var(--gradient-3);
+}
+
+.achievement-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.achievement-description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .achievements-section {
+    padding: 50px 0;
+  }
+  
+  .achievement-card {
+    margin-bottom: 1.5rem;
+    padding: 2rem 1.5rem;
+  }
+  
+  .achievement-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .achievement-title {
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .achievement-description {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .achievements-section {
+    padding: 40px 0;
+  }
+  
+  .achievement-card {
+    margin-bottom: 1rem;
+    padding: 1.2rem 0.8rem;
+    border-radius: 15px;
+  }
+  
+  .achievement-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .achievement-title {
+    font-size: 0.8rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .achievement-description {
+    font-size: 0.65rem;
+    line-height: 1.4;
+  }
+}

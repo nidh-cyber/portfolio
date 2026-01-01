@@ -1,0 +1,58 @@
+.App {
+  position: relative;
+}
+
+section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  position: relative;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: var(--gradient-1);
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  section {
+    padding: 50px 15px;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .section-title::after {
+    width: 60px;
+    height: 3px;
+    bottom: -8px;
+  }
+  
+  section {
+    padding: 40px 10px;
+    min-height: auto;
+  }
+}

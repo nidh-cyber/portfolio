@@ -1,0 +1,200 @@
+.experience-section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.timeline {
+  position: relative;
+  padding: 2rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--gradient-1);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 80px;
+  margin-bottom: 3rem;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 60px;
+  height: 60px;
+  background: var(--gradient-1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+  z-index: 2;
+}
+
+.timeline-content {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 2px solid rgba(99, 102, 241, 0.4);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.timeline-content:hover {
+  transform: translateX(10px);
+  border-color: rgba(99, 102, 241, 0.8);
+  box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 1) 100%);
+}
+
+.timeline-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-company {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.timeline-period {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.timeline-achievements {
+  list-style: none;
+  padding: 0;
+}
+
+.timeline-achievements li {
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.timeline-achievements li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 50px 0;
+  }
+  
+  .timeline {
+    padding: 1.5rem 0;
+  }
+  
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item {
+    padding-left: 60px;
+    margin-bottom: 2rem;
+  }
+  
+  .timeline-marker {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+  
+  .timeline-content {
+    padding: 1.2rem;
+  }
+  
+  .timeline-title {
+    font-size: 1.1rem;
+  }
+  
+  .timeline-company {
+    font-size: 0.95rem;
+  }
+  
+  .timeline-period {
+    font-size: 0.8rem;
+  }
+  
+  .timeline-achievements li {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .experience-section {
+    padding: 40px 0;
+  }
+  
+  .timeline {
+    padding: 1rem 0;
+  }
+  
+  .timeline::before {
+    left: 15px;
+    width: 2px;
+  }
+  
+  .timeline-item {
+    padding-left: 50px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .timeline-marker {
+    width: 30px;
+    height: 30px;
+    font-size: 0.8rem;
+    left: -5px;
+  }
+  
+  .timeline-content {
+    padding: 1rem 0.8rem;
+    border-radius: 12px;
+  }
+  
+  .timeline-title {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .timeline-company {
+    font-size: 0.8rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .timeline-period {
+    font-size: 0.7rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .timeline-achievements li {
+    font-size: 0.65rem;
+    margin-bottom: 0.5rem;
+    padding-left: 1.2rem;
+    line-height: 1.4;
+  }
+}
